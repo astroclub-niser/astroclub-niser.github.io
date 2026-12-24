@@ -333,6 +333,24 @@
             "insta": "upasana_das",
             "linkedin": "upasana-das-01ud",
             "dept": "SPS"
+        },
+        {
+            "name": "Anurenj ER",
+            "batch": 2021,
+            "image": "anurenj.jpg",
+            "role": "Former Talks Team Lead",
+            "email": "anurenj.er@niser.ac.in",
+            "other": "https://twitter.com/Anurenj_E_R",
+            "dept": "SMS"
+        },
+        {
+            "name": "Samarth Mohan Nanjannavar",
+            "batch": 2021,
+            "image": "samarth.jpg",
+            "role": "Former Experiments Team Lead",
+            "email": "samarthm.nanjannavar@niser.ac.in",
+            "dept": "SPS",
+            "caption": "This a place where you explore science the way you want. Use this platform to it's full extent to understand more science and grow. Finally you will have a place with lot of loveable memories at NISER😁."
         }
     ]
 }

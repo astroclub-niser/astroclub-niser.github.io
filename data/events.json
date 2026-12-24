@@ -4,10 +4,55 @@
     ],
     "year26": [
         {
+            "eventName":"Northern Taurid Meteor Shower",
+            "eventDate": "November 13th, 2026",
+            "eventLink": "",
+            "shortDesc": "The Northern Taurid Meteor Shower is an annual meteor shower that peaks in mid-November, offering a great opportunity for stargazers to witness meteors streaking across the night sky.",
+            "images": [
+                "2026/meteor.jpg"
+            ]
+        },
+        {
+            "eventName":"Subcommittee Induction ",
+            "eventDate": "November 07th, 2026",
+            "eventLink": "",
+            "shortDesc": "subcommittee inductions were held to onboard members into four core teams Events, Website, Outreach, and Talks. Prospective recruits were evaluated on their specific skills, creativity, and readiness to take on responsibilities.",
+            "images": [
+                "2026/subinduct.jpg"
+            ]
+        },
+        {
+            "eventName":"Club Induction Quiz",
+            "eventDate": "October 16th, 2026",
+            "eventLink": "",
+            "shortDesc": "An induction quiz was conducted for interested Batch '26 students to welcome prospective members into the club. Participants answered a 16 astronomy question  designed to gauge their curiosity and enthusiasm serving as a starting point before deeper club activities.",
+            "images": [
+                "2026/induct .jpg"
+            ]
+        },
+        {
+            "eventName":"Treasure Hunt 3.0",
+            "eventDate": "August 24th-30th, 2026",
+            "eventLink": "",
+            "shortDesc": "For the third consecutive year, the week-long treasure hunt was organized with three rounds testing patience and teamwork. The first two rounds were online with riddles and finding answers hidden in posters posted all over the campus, hiding answers in the astronomical riddle, while the last round was the main treasure hunt where participants showed keen enthusiasm. The event concluded with the fifth year securing the first and second positions and the first year securing the third position.",
+            "images": [
+                "2026/treasure1.jpg"
+            ]
+        },
+        {
+            "eventName":"Adieu Batch '21",
+            "eventDate": "April 05th, 2026",
+            "eventLink": "",
+            "shortDesc": "Saying goodbye to batch 21 was a bittersweet evening filled with gratitude and quite nostalgia. The last time everyone gathered sharing experiences and memories of the time when they were in the club, Every conversation was a reminder how helpful and supportive everyone  can be at times. ",
+            "images": [
+                "2026/farewell21.jpg"
+            ]
+        },
+        {
             "eventName":"Constelli - A game night with the cosmos",
             "eventDate": "April 01, 2026",
             "eventLink": "",
-            "shortDesc": "",
+            "shortDesc": "It was organised as a fun event on April 1st, with multiple games that combine astronomy and interactive play to make it engaging. The participants came to guess the objects and constellations and draw it so that others can't guess it. It was a friendly competition withplenty of laughs.",
             "images": [
                 "2026/constelli.jpeg"
             ]
@@ -102,7 +147,6 @@
                 "2024/starstrider.jpg"
             ]
         },
-
         {
             "eventName": "Au Revoir Batch '19",
             "eventDate": "May 10th 2024",

@@ -1,6 +1,30 @@
 {
     "astrophotographs": [
         {
+             "object": "Horsehead",
+            "photographer": "Vishal Meena et. al.",
+            "image": "horsehead.jpg",
+            "description": "It is an absorption nebula in orion with a red glow because of ionised HYdrogen gas and the flame nebula can be spotted in the bottom left side."
+        },
+        {
+             "object": "Flame Nebula",
+            "photographer": "Vishal Meena et. al.",
+            "image": "flame.jpg",
+            "description": "It is located 1,350 light-years away beside the star; Alnitak, an active emission nebula in Orion. The dark and dense dust lane bisect the ionized gas and gives it a flame like view."
+        },
+        {
+             "object": "Cigar Galaxy",
+            "photographer": "Vishal Meena",
+            "image": "cigar_galaxy.jpg",
+            "description": "A spiral galaxy with superheated Hydroge gas and undergoing rapid star formation, located in Ursa Major."
+        },
+        {
+             "object": "Bode's Galaxy",
+            "photographer": "Vishal Meena",
+            "image": "bode's.jpg",
+            "description": "It is a spiral galaxy located 12 million light years away in Ursa Major. It has a bright golden core."
+        },
+        {
              "object": "Messier 13",
             "photographer": "Vishal Meena",
             "image": "m13.jpg",

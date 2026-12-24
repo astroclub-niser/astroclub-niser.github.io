@@ -31,6 +31,51 @@
     ],
     "year26":[
         {
+            "title": "On the core-cusp problem",
+            "date": "November 14, 2026",
+            "speaker": "Arnab Biswas",
+            "speaker_desc": "Int. M.Sc. (B22), SPS, NISER",
+            "poster": "14-11-2026.jpg",
+            "youtubeID": "",
+            "abstract": "The cosmological N-body simulations have matured to yield both the large-scale statistical properties of the universe and the highly non-linear small-scale structures. Consequently, they have become indispensable tools in astrophysics and cosmology. One of the earliest and strongest results from these simulations, assuming the ACDM cosmology, is the cusp dark matter density profiles of halos, in which the inner region has a steep slope. However, observations of some dwarf galaxies show a flatter inner profile of the dark matter density, known as a core profile. This discrepancy is known as the Core-Cusp problem in cosmology and remains an unsolved problem to date. While the earliest speculations proposed alternative theories of dark matter that contradict the widely successful ACDM cosmology, recent work has suggested that some of the assumptions underlying the inference of profiles from observations might be invalid. In this talk, will present an overview of the problem and some of the proposed solutions."
+        },
+        {
+            "title": "The Universe: A User's Manual",
+            "date": "October 24, 2026",
+            "speaker": "Shakshi Sinha",
+            "speaker_desc": "Int. M.Sc. (B24), SPS, NISER",
+            "poster": "",
+            "youtubeID": "2Wj7ev0y1B0&t=1s",
+            "abstract": "Despite the immense scale of the Universe and a continuous expansion over 13.8 billion years, the physical laws defining it are quite simple. These laws are applicable over enormous distances, energies and timescales. This talk presents an overview of standard cosmological concepts, focusing on how Hubble's empirical model plays a deterministic role in cosmic expansion, energy density, and space time geometry."
+        },
+        {
+            "title": "Fundamental Astrophysics",
+            "date": "October 17, 2026",
+            "speaker": "Rishi Kumar Vura",
+            "speaker_desc": "Int. M.Sc. (B24), SPS, NISER",
+            "poster": "",
+            "youtubeID": "0kb_eiDYTQs",
+            "abstract": "Celestial objects are seen by an observer as 2-D projections onto a hemisphere. However, it is essential that the distances to these objects are known to ascertain the properties of these objects and the phenomena influencing them. The distance alone does not provide a clear description of these processes and a visual aid is required to explain what is happening out there. Human eyes are limited by several factors and thus astronomers have developed different types of telescopes to see the cosmic phenomena. Basic analysis of the objects in view can be done by photometry, a study of the brightness of individual pixels in the image obtained."
+        },
+        {
+            "title": "MHD in Solar Physics",
+            "date": "September 9, 2026",
+            "speaker": "Aseema Nandi",
+            "speaker_desc": "Int. M.Sc. (B24), SPS, NISER",
+            "poster": "",
+            "youtubeID": "Cn3e9MqL3bM",
+            "abstract": "The Sun is a dynamic plasma where magnetic fields and plasma flows constantly interact. Magnetohydrodynamics (MHD) gives us a way to understand this interaction by combining the physics of fluids and magnetic fields. In this talk, we will explore how MHD helps us understand the solar dynamo, turbulence, MHD waves, coronal heating and magnetic reconnection. We will also look at how these processes can be observed, and briefly see how similar ideas apply to magnetic fields and dynamos in galaxies."
+        },
+        {
+            "title": "Reading the Atmosphere of Distant Worlds",
+            "date": "August 22nd, 2026",
+            "speaker": "Amit Majumdar",
+            "speaker_desc": "PhD Scholar (SEPS), NISER",
+            "poster": "22-08-2026.jpg",
+            "youtubeID": "",
+            "abstract": "Exoplanet science sits at the intersection of observational astrophysics, instrument design, and computational modeling—and in this seminar, I want to walk you through all three layers, starting from the very fundamentals. I will begin with a ground-up introduction to observational astrophysics: what different types of telescopes (ground-based vs. space-based) are designed to do, why we observe in certain wavelength bands, and what atmospheric windows are accessible from the ground versus what forces us to go to space. From there, we will build our way up to the central question: How do we not only detect a transiting exoplanet, but also learn what its atmosphere is made of?"
+        },
+        {
             "title": "Mach's Principle: A radical Venture",
             "date": "April 14, 2026",
             "speaker": "Arnab Biswas",
